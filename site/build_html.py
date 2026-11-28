@@ -101,6 +101,7 @@ def render(cfg):
         '<dl class="skills">'
         f'<dt>Languages</dt><dd>{" · ".join(e(x) for x in s["languages"])}</dd>'
         f'<dt>Technologies</dt><dd>{" · ".join(e(x) for x in s["technologies"])}</dd>'
+        f'<dt>Licenses</dt><dd>{" · ".join(e(x) for x in s["licenses"])}</dd>'
         f'<dt>Interests</dt><dd>{" · ".join(e(x) for x in cfg["interests"])}</dd>'
         "</dl>"
     ]

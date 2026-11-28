@@ -62,6 +62,7 @@
     #[
       *Languages:* #configuration.skills.languages.join("  •  ") \
       *Technologies:* #configuration.skills.technologies.join("  •  ") \
+      *Licenses:* #configuration.skills.licenses.join("  •  ") \
       *Interests:* #configuration.interests.join("  •  ")
     ]
 

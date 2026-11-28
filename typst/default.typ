@@ -170,5 +170,7 @@
   linebreak()
   [*Technologies:* ] + configuration.skills.technologies.join("  •  ")
   linebreak()
+  [*Licenses:* ] + configuration.skills.licenses.join("  •  ")
+  linebreak()
   [*Interests:* ] + configuration.interests.join("  •  ")
 }

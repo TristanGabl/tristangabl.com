@@ -1,7 +1,7 @@
 skills:
     languages:
-        - 'German (native)'
-        - 'English (C2)'
+        - "German\u00a0(native)"
+        - "English\u00a0(C2)"
     technologies:
         - C
         - C++

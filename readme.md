@@ -2,9 +2,7 @@
 
 Typst version of my CV using a yml file with a custom template. 
 
-[Short CV PDF](https://tristangabl.github.io/typstCV/short/cv_tristan_gabl.pdf)
-
-[Default CV PDF](https://tristangabl.github.io/typstCV/default/cv_tristan_gabl.pdf)
+[CV website](https://tristangabl.com) · [CV PDF](https://tristangabl.com/default/cv_tristan_gabl.pdf)
 
 ## Deploy
 

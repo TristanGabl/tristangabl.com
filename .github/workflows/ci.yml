@@ -27,8 +27,7 @@ jobs:
             - name: Install and run typst
               run: |
                 cargo install --locked typst-cli
-                mkdir -p cv/short cv/default
-                typst compile typst/short.typ cv/short/cv_tristan_gabl.pdf
+                mkdir -p cv/default
                 typst compile typst/default.typ cv/default/cv_tristan_gabl.pdf
                 cp site/pdf.html site/CNAME cv/
             - name: Build HTML CV
